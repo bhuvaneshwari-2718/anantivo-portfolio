@@ -1,36 +1,60 @@
 # Anantivo Studio
 
-A custom React / Vite portfolio with Tailwind CSS, Motion and self-hosted fonts.
+Cinematic, architectural portfolio for Anantivo Studio. Built with React, Vite, Tailwind CSS and Motion. Uses locally bundled Manrope and Instrument Serif fonts.
 
-## Local preview
+## Open the website on Windows
+
+1. Download the repository ZIP and select **Extract All**.
+2. Open the extracted folder that contains `package.json`. Depending on your extraction settings, it may be one folder inside the first folder.
+3. Right-click an empty area in that folder and select **Open in Terminal**.
+4. Run:
+
+```powershell
+npm.cmd install
+npm.cmd run dev
+```
+
+Open the localhost address printed in the terminal. Keep the terminal running while viewing the website. Stop it with `Ctrl+C`.
+
+## Production
 
 ```sh
 npm ci
-npm run dev
-```
-
-Open the localhost URL printed by Vite. For the production build:
-
-```sh
 npm run build
 npm run preview
 ```
 
+Deploy the entire `dist/` folder to a static host. Both `/index.html` and `/all-work.html` are build entry points, so the gallery works without server-side routing or redirect rules. A domain-root deployment is assumed.
+
+## Pages and interactions
+
+- `/`: Home, Featured Work (3 concepts), Services, About, Process and Contact.
+- `/all-work.html`: 12 concept categories, working category filters and project previews.
+- Project cards open accessible native modal dialogs, with keyboard-operable tabs and project-specific WhatsApp links.
+- All contact routes open WhatsApp. There are no enquiry forms, email forms, video players or showreels.
+- Native section navigation, expanded navigation menu, responsive layouts, reduced-motion support and visible focus states.
+
 ## Contact configuration
 
-Edit `src/config.js` with a real email address and WhatsApp number (international digits only). Until configured, the form downloads a plain-text project brief and the WhatsApp button explains its unavailable status. Nothing is submitted or stored. Once email is configured, submitting opens the visitor's email application; there is no backend delivery service.
+Update `src/config.js` to change the WhatsApp number or default message. The supplied number is stored as international digits, without `+` or spaces. The site opens WhatsApp with a prepared message; the visitor chooses whether to send it. No message is sent automatically, and the website does not collect enquiry data.
 
-## Content and assets
+## Honest concept content
 
-All three projects are explicitly labelled, fictional self-initiated concepts. Case studies describe design explorations, not completed client work. Project artwork and the hero SVG are original code-based illustrations. No external images or tracking services are used. Fontsource supplies the locally bundled open-source Syne, Manrope and Instrument Serif fonts with their package licenses.
+All 12 projects are self-initiated visual explorations for fictional businesses. They are not real clients or commissioned work. The first three have interactive local content previews. Gallery examples do not offer live business services, bookings, orders, payments or medical advice. No testimonials, awards or client performance statistics are claimed.
 
-## Accessibility
+## Images and fonts
 
-Includes a skip link, visible focus indicators, native modal dialogs with Escape support, labelled form inputs, native validation, reduced-motion handling, responsive navigation and accordion state announcements.
+Architectural and category imagery was created for this design with AI image generation. The visuals are illustrative, not photographs of actual studio premises or clients. WebP imagery is bundled inside SVG containers for portable source delivery. No external image service, font CDN or analytics service is required. Fontsource packages contain the open-source font licences.
 
 ## Structure
 
-- `src/main.jsx`: reusable components and portfolio content
-- `src/style.css`: visual system and responsive layouts
-- `src/config.js`: contact configuration
-- `public/favicon.svg`: studio favicon
+- `src/components/`: shared UI, navigation, project cards and accessible dialogs.
+- `src/pages/`: homepage and All Work page.
+- `src/data.js`: the 12 project concepts, services and process copy.
+- `src/config.js`: configurable WhatsApp details.
+- `src/style.css`: design system, layouts and responsive behaviour.
+- `public/images/`: original generated visual assets, optimised for the site.
+
+## Browser validation
+
+Reviewed at 1440px, 768px, 390px and 320px. Checks cover horizontal overflow, 3 featured concepts, 12 gallery concepts, category filters, project dialogs, keyboard tabs, Escape dismissal, focus restoration, navigation and WhatsApp URLs. A separate check covers the production output.
