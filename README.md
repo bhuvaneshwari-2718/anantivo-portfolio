@@ -36,7 +36,7 @@ Deploy the entire `dist/` folder to a static host. Both `/index.html` and `/all-
 
 ## Contact configuration
 
-Update `src/config.js` to change the WhatsApp number, default message, email address or Instagram handle. The supplied number is stored as international digits, without `+` or spaces. The site opens WhatsApp with a prepared message; the visitor chooses whether to send it. Email opens the visitor’s configured email app at `anantivostudio@gmail.com`; Instagram opens `@anantivostudio` in a new tab. No message is sent automatically, and the website does not collect enquiry data.
+Update `src/config.js` to change the WhatsApp number, default message, email address or Instagram handle. The supplied number is stored as international digits, without `+` or spaces. The site opens WhatsApp with a prepared message; the visitor chooses whether to send it. Email opens a Gmail compose window in a new tab, addressed to `anantivostudio@gmail.com` (Gmail sign-in may be required); Instagram opens `@anantivostudio` in a new tab. No message is sent automatically, and the website does not collect enquiry data.
 
 ## Honest concept content
 
