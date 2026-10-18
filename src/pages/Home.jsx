@@ -267,8 +267,7 @@ export function ContactSection() {
           <p>
             Have a project idea or want to discuss your requirements?
             <br />
-            Connect on WhatsApp, email or Instagram and let’s turn your ideas
-            into a thoughtful website.
+            Get in touch and let’s turn your ideas into a thoughtful website.
           </p>
           <ContactLinks arrow />
         </Reveal>
