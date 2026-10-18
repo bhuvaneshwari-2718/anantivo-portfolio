@@ -1,6 +1,6 @@
 import React from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { whatsappUrl } from "../config";
+import { studio, whatsappUrl } from "../config";
 import Icon from "./Icon";
 export function Reveal({ children, className = "", delay = 0 }) {
   const reduce = useReducedMotion();
@@ -33,6 +33,7 @@ export function WhatsAppLink({
     <a
       className={`whatsapp-link ${className}`}
       href={whatsappUrl(message)}
+      aria-label={typeof children === "string" ? children : "Chat on WhatsApp"}
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -40,6 +41,40 @@ export function WhatsAppLink({
       <span>{children}</span>
       {arrow && <Icon name="arrow" className="cta-arrow" />}
     </a>
+  );
+}
+export function ContactLinks({
+  compact = false,
+  arrow = false,
+  message,
+  whatsappLabel = "Chat on WhatsApp",
+}) {
+  return (
+    <div className={`contact-links${compact ? " contact-links-compact" : ""}`}>
+      <WhatsAppLink message={message} arrow={arrow}>
+        {whatsappLabel}
+      </WhatsAppLink>
+      <a
+        className="contact-social-link"
+        href={`mailto:${studio.email}`}
+        aria-label={`Email ${studio.email}`}
+        title={studio.email}
+      >
+        <Icon name="email" />
+        <span>Email</span>
+      </a>
+      <a
+        className="contact-social-link"
+        href={`https://www.instagram.com/${studio.instagram}/`}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Visit @${studio.instagram} on Instagram`}
+        title={`@${studio.instagram}`}
+      >
+        <Icon name="instagram" />
+        <span>Instagram</span>
+      </a>
+    </div>
   );
 }
 export function Label({ children }) {
