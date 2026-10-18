@@ -31,12 +31,12 @@ Deploy the entire `dist/` folder to a static host. Both `/index.html` and `/all-
 - `/`: Home, Featured Work (3 concepts), Services, About, Process and Contact.
 - `/all-work.html`: 12 concept categories, working category filters and project previews.
 - Project cards open accessible native modal dialogs, with keyboard-operable tabs and project-specific WhatsApp links.
-- All contact routes open WhatsApp. There are no enquiry forms, email forms, video players or showreels.
+- Contact groups offer WhatsApp, a direct email link and Instagram. There are no enquiry forms, email forms, video players or showreels.
 - Native section navigation, expanded navigation menu, responsive layouts, reduced-motion support and visible focus states.
 
 ## Contact configuration
 
-Update `src/config.js` to change the WhatsApp number or default message. The supplied number is stored as international digits, without `+` or spaces. The site opens WhatsApp with a prepared message; the visitor chooses whether to send it. No message is sent automatically, and the website does not collect enquiry data.
+Update `src/config.js` to change the WhatsApp number, default message, email address or Instagram handle. The supplied number is stored as international digits, without `+` or spaces. The site opens WhatsApp with a prepared message; the visitor chooses whether to send it. Email opens the visitor’s configured email app at `anantivostudio@gmail.com`; Instagram opens `@anantivostudio` in a new tab. No message is sent automatically, and the website does not collect enquiry data.
 
 ## Honest concept content
 
