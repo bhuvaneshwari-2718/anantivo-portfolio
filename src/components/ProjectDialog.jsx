@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ConceptVisual } from "./ProjectCard";
-import { Label, WhatsAppLink } from "./Shared";
+import { Label, ContactLinks } from "./Shared";
 import Icon from "./Icon";
 export default function ProjectDialog({ project: p, onClose }) {
   const ref = useRef(null),
@@ -123,11 +123,10 @@ export default function ProjectDialog({ project: p, onClose }) {
             design preview is not a commissioned client website. Bookings,
             purchases and business services are not offered.
           </p>
-          <WhatsAppLink
+          <ContactLinks
             message={`Hello Anantivo Studio! I am interested in a ${p.category.toLowerCase()} website, inspired by your ${p.brand} concept.`}
-          >
-            Discuss a similar website
-          </WhatsAppLink>
+            whatsappLabel="Discuss a similar website"
+          />
         </div>
       </div>
     </dialog>
