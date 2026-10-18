@@ -12,6 +12,6 @@ If GitHub does not display a picture, use **Download raw file** at the top right
 
 ## Included in the website
 
-One scrolling homepage, three featured concept previews, four services, About, a four-step process, WhatsApp-only contact and a separate All Work page with twelve filterable concept categories.
+One scrolling homepage, three featured concept previews, four services, About, a four-step process, WhatsApp, email and Instagram contact links and a separate All Work page with twelve filterable concept categories.
 
 All projects are self-initiated fictional concepts. The architectural images are illustrative generated assets. The website does not claim real clients, awards or performance statistics.
