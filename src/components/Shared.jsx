@@ -29,10 +29,12 @@ export function WhatsAppLink({
   message,
   arrow = false,
 }) {
+  const href = whatsappUrl(message);
+  if (!href) return null;
   return (
     <a
       className={`whatsapp-link ${className}`}
-      href={whatsappUrl(message)}
+      href={href}
       aria-label={typeof children === "string" ? children : "Chat on WhatsApp"}
       target="_blank"
       rel="noopener noreferrer"
