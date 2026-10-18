@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { Brand, WhatsAppLink } from "./Shared";
+import { Brand, ContactLinks } from "./Shared";
 import Icon from "./Icon";
 const links = [
   ["Home", "home"],
@@ -66,7 +66,7 @@ export default function Header({ gallery = false }) {
             ))}
           </nav>
           <div className="header-actions">
-            <WhatsAppLink />
+            <ContactLinks compact />
             <button
               className="menu-button"
               onClick={() => setOpen(true)}
@@ -114,7 +114,7 @@ export default function Header({ gallery = false }) {
                 <Icon name="arrow" />
               </a>
             </nav>
-            <WhatsAppLink arrow />
+            <ContactLinks arrow />
           </div>
         </dialog>
       )}
