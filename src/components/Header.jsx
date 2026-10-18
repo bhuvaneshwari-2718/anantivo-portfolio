@@ -38,12 +38,14 @@ export default function Header({ gallery = false }) {
   useEffect(() => {
     if (!open) return;
     const el = dialog.current;
+    const opener = document.activeElement;
     el.showModal();
     const overflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = overflow;
       if (el.open) el.close();
+      if (opener instanceof HTMLElement) opener.focus({ preventScroll: true });
     };
   }, [open]);
   const href = (id) => (gallery ? `/#${id}` : `#${id}`);
