@@ -52,6 +52,19 @@ export default function Icon({ name = "arrow", className = "" }) {
         <circle cx="16" cy="8" r="1.5" />
       </>
     ),
+    email: (
+      <>
+        <rect x="3" y="5" width="18" height="14" rx="3" />
+        <path d="m4 7 8 6 8-6" />
+      </>
+    ),
+    instagram: (
+      <>
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none" />
+      </>
+    ),
     whatsapp: (
       <>
         <path d="M21 11.5a9 9 0 0 1-13.3 7.9L3 21l1.6-4.7A9 9 0 1 1 21 11.5Z" />
