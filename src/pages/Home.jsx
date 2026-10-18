@@ -1,6 +1,6 @@
 import React from "react";
 import { projects, services, process } from "../data";
-import { Reveal, Label, WhatsAppLink, Photo } from "../components/Shared";
+import { Reveal, Label, ContactLinks, Photo } from "../components/Shared";
 import ProjectCard, { ConceptVisual } from "../components/ProjectCard";
 import Icon from "../components/Icon";
 export default function Home({ onOpen }) {
@@ -267,10 +267,10 @@ export function ContactSection() {
           <p>
             Have a project idea or want to discuss your requirements?
             <br />
-            Chat with me on WhatsApp and let’s turn your ideas into a thoughtful
-            website.
+            Connect on WhatsApp, email or Instagram and let’s turn your ideas
+            into a thoughtful website.
           </p>
-          <WhatsAppLink arrow />
+          <ContactLinks arrow />
         </Reveal>
       </div>
     </section>
