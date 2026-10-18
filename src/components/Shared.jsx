@@ -56,9 +56,11 @@ export function ContactLinks({
       </WhatsAppLink>
       <a
         className="contact-social-link"
-        href={`mailto:${studio.email}`}
-        aria-label={`Email ${studio.email}`}
-        title={studio.email}
+        href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(studio.email)}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Email ${studio.email} in Gmail (opens in a new tab)`}
+        title={`Compose an email to ${studio.email} in Gmail`}
       >
         <Icon name="email" />
         <span>Email</span>
